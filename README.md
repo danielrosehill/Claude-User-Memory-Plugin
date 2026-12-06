@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Archived 2026-12-06.** This plugin was folded into [`context-mgmt`](https://github.com/danielrosehill/Context-Mgmt), which now carries its skills. Install that instead; this repo is kept read-only for history.
+
 # claude-user-memory
 
 A Claude Code plugin that gives Claude a **persistent, cross-session memory layer about the user**. Two isolated contexts — personal and work — so Claude can remember your preferences, role, ongoing projects, and corrections across sessions without mixing the two.
